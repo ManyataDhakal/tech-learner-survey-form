@@ -1,0 +1,132 @@
+/* Reset Default Styles */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body{
+    font-size: 14px;
+    background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+}
+
+/* Main Container */
+.container{
+    background-color: white;
+    width: 600px;
+    padding:25px 35px;
+    margin: 50px auto 0;
+    border-top: 5px solid blue;
+    box-shadow: 0 0 7px 5px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+/* Form Heading */
+.container h2{
+    font-size: 20px;
+    line-height: 24px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Subtitle */
+.subtitle{
+    text-align:center;
+    color: #666;
+    margin-bottom:20px;
+}
+
+/* Input Field Container */
+.input-name{
+    width: 90%;
+    position: relative;
+    margin: 12px auto;
+}
+
+/* Icons */
+.lock{
+    padding: 8px  11px;
+    color: blue;
+}
+
+/* Text Inputs, Select and Textarea */
+.input-name input[type="text"],
+.input-name input[type="email"],
+.input-name select,
+.input-name textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Radio Buttons and Checkboxes */
+.input-name input[type="radio"],
+.input-name input[type="checkbox"] {
+    width: auto;
+    margin: 6px 8px 6px 0;
+}
+
+/* Placeholder Text */
+::placeholder{
+    color:#888;
+}
+
+/* Grid Layout for Options */
+.options{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:8px;
+}
+
+/* Labels and Section Titles */
+.input-name > label,
+.input-name > p{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/*Submit Button */
+.input-name button{
+    width: 100%;
+    padding: 12px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight:bold;
+    transition: 0.3s;
+}
+
+/* Input Focus Effect */
+input:focus,
+select:focus,
+textarea:focus{
+    outline:none;
+    border-color:blue;
+    box-shadow: 0 0 5px rgba(0, 0, 255, 0.3);
+}
+
+/* Button Hover Effect */
+button:hover{
+    background-color: #0000cc;
+    transition: 0.3s;
+}
+
+/* Responsive Design */
+@media (max-width: 600px){
+    .container{
+        width: 90%;
+        padding: 20px;
+    }
+
+    .options{
+        grid-template-columns: 1fr;
+    }
+}
+

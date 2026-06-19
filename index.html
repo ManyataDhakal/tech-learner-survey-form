@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Learner Survey Form</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <!-- Add icon library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+ <div class="container">
+    <!--Header Section-->
+    <h2>
+    <i class="fa fa-laptop"></i>
+    Tech Learner Survey Form 
+      </h2>
+      <p class="subtitle">
+        Share your skills, interests, and career goals.
+      </p>
+    <div class="form-container">
+     <form id="surveyForm">
+        <!--Personal Information-->
+        <div class="input-name">   
+           <label><i class="fa fa-user-o lock"></i>
+        Full Name 
+            </label>  
+            <input type="text" placeholder="Enter your full name" required>  
+        </div>
+
+        <div class="input-name">
+            <label><i class="fa fa-envelope lock"></i>Email Address</label>
+            <input type="email" placeholder="Enter your email address" required>
+        </div>
+
+        <div class="input-name">
+            <label><i class="fa fa-university lock"></i>College / University</label>
+            <input type="text" placeholder="Enter your college or university" required>
+        </div>
+
+        <div class="input-name">
+           <label><i class="fa fa-graduation-cap lock"></i>Semester</label>
+            <input type="text" placeholder="e.g 4th Semester" required>
+        </div>
+
+        <!--Career Interest-->
+        <div class="input-name">
+            <p><i class="fa fa-briefcase lock"></i>Career Interest</p>
+
+            <div class="options">
+            <label><input type="radio" name="career"> QA Testing</label>
+            <label><input type="radio" name="career"> Web Development</label>
+            <label><input type="radio" name="career"> Data Analysis</label>
+            <label><input type="radio" name="career"> Cybersecurity</label>
+            </div>
+        </div>
+
+        <!--Technical Skills-->
+        <div class="input-name">
+            <p><i class="fa fa-cogs lock"></i>Technical Skills</p>
+
+            <div class="options">
+            <label><input type="checkbox">HTML</label>
+            <label><input type="checkbox">CSS</label>
+            <label><input type="checkbox">JavaScript</label>
+            <label><input type="checkbox"> Python</label>
+            <label><input type="checkbox"> Java</label>
+            <label><input type="checkbox"> SQL</label>
+            </div> 
+        </div>
+
+        <!--Learning Platform-->
+        <div class="input-name">
+            <p>
+                <i class="fa fa-book lock"></i>
+                Learning Platform
+            </p>
+            <select required>
+                <option value="" selected disabled>Select a platform</option>
+                <option>FreeCodeCamp</option>
+                <option>LinkedIn Learning</option>
+                <option>YouTube</option>
+                <option>Coursera</option>
+            </select>
+        </div>
+
+        <!--Dream Role-->
+        <div class="input-name">
+            <p><i class="fa fa-bullseye lock"></i>Dream Role</p>
+            <select required>
+            <option value="" selected disabled>Select your dream role</option>
+            <option>QA Engineer</option>
+            <option>Frontend Developer</option>
+            <option>Backend Developer</option>
+            <option>Data Analyst</option>
+            </select>
+        </div>
+
+        <!--Learning Goals-->
+        <div class="input-name">
+            <p><i class="fa fa-pencil lock"></i>Learning Goals</p>
+            <textarea rows="5" placeholder="Describe your learning goals" required>
+            </textarea>
+        </div>
+
+        <div class="input-name">
+            <button type="submit">Submit
+            </button>
+        </div>
+     </form>
+    </div>
+ </div> 
+
+ <script>
+    //Show success message after form submission
+    document.getElementById("surveyForm").addEventListener("submit", function(event){
+        event.preventDefault();
+        alert("Thank You! Your survey has been submitted.");
+        this.reset();
+    })
+ </script>  
+</body>
+</html>
